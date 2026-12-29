@@ -1,0 +1,8 @@
+name = "hafiz-library-submit"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+GITHUB_REPO = "boudinabentriou/hafiz-library"
+GITHUB_BRANCH = "main"
+MAX_FILE_BYTES = "10485760"
