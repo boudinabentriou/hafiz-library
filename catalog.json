@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-12-31T19:34:32.524156Z",
+  "updatedAt": "2026-12-31T19:56:56.834122Z",
   "books": [
     {
       "bookId": "bac-dz-hist-figures-u1",
@@ -49,6 +49,22 @@
       "sizeBytes": 3330,
       "updatedAt": "2026-12-31T19:34:32.524156Z",
       "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_history_figures_unit3.hfz"
+    },
+    {
+      "bookId": "bac-dz-sharia-complete",
+      "title": "الشريعة الإسلامية — ملخص البكالوريا الشامل",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "العلوم الإسلامية",
+      "tags": [
+        "ملخص",
+        "شريعة",
+        "دروس البكالوريا"
+      ],
+      "cardCount": 31,
+      "sizeBytes": 7385,
+      "updatedAt": "2026-12-31T19:56:56.834122Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_islamic_sciences_complete.hfz"
     },
     {
       "bookId": "online-english-vocab-01",
