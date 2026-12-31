@@ -1,7 +1,55 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-12-29T11:22:53.420972Z",
+  "updatedAt": "2026-12-31T19:34:32.524156Z",
   "books": [
+    {
+      "bookId": "bac-dz-hist-figures-u1",
+      "title": "شخصيات التاريخ — الوحدة 1 (الثنائية القطبية)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "التاريخ",
+      "tags": [
+        "شخصيات",
+        "الوحدة 1",
+        "الحرب الباردة"
+      ],
+      "cardCount": 22,
+      "sizeBytes": 4602,
+      "updatedAt": "2026-12-31T19:34:32.524156Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_history_figures_unit1.hfz"
+    },
+    {
+      "bookId": "bac-dz-hist-figures-u2",
+      "title": "شخصيات التاريخ — الوحدة 2 (الثورة الجزائرية)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "التاريخ",
+      "tags": [
+        "شخصيات",
+        "الوحدة 2",
+        "الثورة الجزائرية"
+      ],
+      "cardCount": 28,
+      "sizeBytes": 5570,
+      "updatedAt": "2026-12-31T19:34:32.524156Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_history_figures_unit2.hfz"
+    },
+    {
+      "bookId": "bac-dz-hist-figures-u3",
+      "title": "شخصيات التاريخ — الوحدة 3 (حركات التحرر)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "التاريخ",
+      "tags": [
+        "شخصيات",
+        "الوحدة 3",
+        "حركات التحرر"
+      ],
+      "cardCount": 14,
+      "sizeBytes": 3330,
+      "updatedAt": "2026-12-31T19:34:32.524156Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_history_figures_unit3.hfz"
+    },
     {
       "bookId": "online-english-vocab-01",
       "title": "Essential English Vocabulary",
