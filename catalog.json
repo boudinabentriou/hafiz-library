@@ -1,7 +1,226 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2027-01-01T09:37:11.328100Z",
+  "updatedAt": "2027-01-01T09:45:54.377702Z",
   "books": [
+    {
+      "bookId": "bac-dz-accounting",
+      "title": "قوانين التسيير المحاسبي والمالي (بكالوريا تسيير)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "التسيير المحاسبي والمالي",
+      "tags": [
+        "تسيير واقتصاد",
+        "محاسبة",
+        "قوانين"
+      ],
+      "cardCount": 8,
+      "sizeBytes": 2449,
+      "updatedAt": "2027-01-01T09:44:49.246006Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_accounting_formulas.hfz"
+    },
+    {
+      "bookId": "bac-dz-ar-criticism",
+      "title": "تقويمات نقدية وأهم الشعراء والكتّاب في البكالوريا",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "اللغة العربية",
+      "tags": [
+        "تقويم نقدي",
+        "شعراء وكتاب"
+      ],
+      "cardCount": 10,
+      "sizeBytes": 3204,
+      "updatedAt": "2027-01-01T09:43:41.326228Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_arabic_criticism_poets.hfz"
+    },
+    {
+      "bookId": "bac-dz-ar-grammar",
+      "title": "قواعد الإعراب المتكررة في البكالوريا (إذا، إذ، لو، لولا، كم، أي)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "اللغة العربية",
+      "tags": [
+        "إعراب",
+        "البناء اللغوي"
+      ],
+      "cardCount": 14,
+      "sizeBytes": 3672,
+      "updatedAt": "2027-01-01T09:43:41.326228Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_arabic_grammar_particles.hfz"
+    },
+    {
+      "bookId": "bac-dz-ar-rhetoric",
+      "title": "البلاغة في البكالوريا (الصور البيانية والمحسنات البديعية)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "اللغة العربية",
+      "tags": [
+        "بلاغة",
+        "صور بيانية",
+        "محسنات"
+      ],
+      "cardCount": 10,
+      "sizeBytes": 3306,
+      "updatedAt": "2027-01-01T09:43:41.326228Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_arabic_rhetoric.hfz"
+    },
+    {
+      "bookId": "bac-dz-ar-schools",
+      "title": "المدارس والتيارات الأدبية في البكالوريا (خصائصها وروّادها)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "اللغة العربية",
+      "tags": [
+        "أدب",
+        "مدارس أدبية"
+      ],
+      "cardCount": 10,
+      "sizeBytes": 3084,
+      "updatedAt": "2027-01-01T09:43:41.326228Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_arabic_schools.hfz"
+    },
+    {
+      "bookId": "bac-dz-ar-sentences",
+      "title": "الجمل التي لها محل من الإعراب والتي لا محل لها (بكالوريا)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "اللغة العربية",
+      "tags": [
+        "إعراب الجمل",
+        "البناء اللغوي"
+      ],
+      "cardCount": 14,
+      "sizeBytes": 3219,
+      "updatedAt": "2027-01-01T09:43:41.326228Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_arabic_sentences.hfz"
+    },
+    {
+      "bookId": "bac-dz-bio-u1",
+      "title": "علوم الطبيعة والحياة — الوحدة 1 (تركيب البروتين)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "علوم الطبيعة والحياة",
+      "tags": [
+        "علوم",
+        "الوحدة 1",
+        "تركيب البروتين"
+      ],
+      "cardCount": 10,
+      "sizeBytes": 3029,
+      "updatedAt": "2027-01-01T09:44:49.246006Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_bio_unit1_protein_synthesis.hfz"
+    },
+    {
+      "bookId": "bac-dz-bio-u2",
+      "title": "علوم الطبيعة والحياة — الوحدة 2 (بنية ووظيفة البروتين)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "علوم الطبيعة والحياة",
+      "tags": [
+        "علوم",
+        "الوحدة 2",
+        "بنية البروتين"
+      ],
+      "cardCount": 6,
+      "sizeBytes": 2334,
+      "updatedAt": "2027-01-01T09:44:49.246006Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_bio_unit2_protein_structure.hfz"
+    },
+    {
+      "bookId": "bac-dz-bio-u3",
+      "title": "علوم الطبيعة والحياة — الوحدة 3 (النشاط الإنزيمي للبروتينات)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "علوم الطبيعة والحياة",
+      "tags": [
+        "علوم",
+        "الوحدة 3",
+        "الإنزيمات"
+      ],
+      "cardCount": 7,
+      "sizeBytes": 2389,
+      "updatedAt": "2027-01-01T09:44:49.246006Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_bio_unit3_enzymes.hfz"
+    },
+    {
+      "bookId": "bac-dz-bio-u4",
+      "title": "علوم الطبيعة والحياة — الوحدة 4 (المناعة — الدفاع عن الذات)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "علوم الطبيعة والحياة",
+      "tags": [
+        "علوم",
+        "الوحدة 4",
+        "المناعة"
+      ],
+      "cardCount": 7,
+      "sizeBytes": 2528,
+      "updatedAt": "2027-01-01T09:44:49.246006Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_bio_unit4_immunity.hfz"
+    },
+    {
+      "bookId": "bac-dz-bio-u5",
+      "title": "علوم الطبيعة والحياة — الوحدة 5 (الاتصال العصبي)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "علوم الطبيعة والحياة",
+      "tags": [
+        "علوم",
+        "الوحدة 5",
+        "الاتصال العصبي"
+      ],
+      "cardCount": 6,
+      "sizeBytes": 2379,
+      "updatedAt": "2027-01-01T09:44:49.246006Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_bio_unit5_nervous.hfz"
+    },
+    {
+      "bookId": "bac-dz-bio-u6",
+      "title": "علوم الطبيعة والحياة — الوحدة 6 (التركيب الضوئي)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "علوم الطبيعة والحياة",
+      "tags": [
+        "علوم",
+        "الوحدة 6",
+        "التركيب الضوئي"
+      ],
+      "cardCount": 4,
+      "sizeBytes": 1781,
+      "updatedAt": "2027-01-01T09:44:49.246006Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_bio_unit6_photosynthesis.hfz"
+    },
+    {
+      "bookId": "bac-dz-bio-u7",
+      "title": "علوم الطبيعة والحياة — الوحدة 7 (التنفس والتخمر)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "علوم الطبيعة والحياة",
+      "tags": [
+        "علوم",
+        "الوحدة 7",
+        "التنفس"
+      ],
+      "cardCount": 4,
+      "sizeBytes": 1751,
+      "updatedAt": "2027-01-01T09:44:49.246006Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_bio_unit7_respiration.hfz"
+    },
+    {
+      "bookId": "bac-dz-econ-mgmt",
+      "title": "مصطلحات وقوانين الاقتصاد والمناجمنت (بكالوريا تسيير)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الاقتصاد والمناجمنت",
+      "tags": [
+        "تسيير واقتصاد",
+        "مصطلحات"
+      ],
+      "cardCount": 10,
+      "sizeBytes": 2774,
+      "updatedAt": "2027-01-01T09:44:49.246006Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_econ_management.hfz"
+    },
     {
       "bookId": "bac-dz-en-questions",
       "title": "أهم أسئلة الإنجليزية في البكالوريا (معناها وطريقة الإجابة)",
@@ -234,6 +453,21 @@
       "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_islamic_sciences_complete.hfz"
     },
     {
+      "bookId": "bac-dz-law-summary",
+      "title": "ملخص القانون — بكالوريا الجزائر (العقود، الشركات، العمل، الميزانية)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "القانون",
+      "tags": [
+        "تسيير واقتصاد",
+        "قانون"
+      ],
+      "cardCount": 8,
+      "sizeBytes": 2590,
+      "updatedAt": "2027-01-01T09:44:49.246006Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_law_summary.hfz"
+    },
+    {
       "bookId": "bac-dz-math-u1",
       "title": "قوانين الرياضيات — الوحدة 1 (الدوال، الأسية واللوغاريتمية)",
       "author": "مكتبة حافظ",
@@ -312,6 +546,96 @@
       "sizeBytes": 3287,
       "updatedAt": "2027-01-01T01:21:26.878911Z",
       "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_math_unit5_complex.hfz"
+    },
+    {
+      "bookId": "bac-dz-phil-p1",
+      "title": "أقوال الفلاسفة — الإشكالية 1 (السؤال العلمي والفلسفي)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الفلسفة",
+      "tags": [
+        "أقوال الفلاسفة",
+        "الإشكالية 1"
+      ],
+      "cardCount": 10,
+      "sizeBytes": 2731,
+      "updatedAt": "2027-01-01T09:43:41.326228Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_phil_p1_question.hfz"
+    },
+    {
+      "bookId": "bac-dz-phil-p2",
+      "title": "أقوال الفلاسفة — الإشكالية 2 (الرياضيات والعلوم التجريبية والبيولوجيا)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الفلسفة",
+      "tags": [
+        "أقوال الفلاسفة",
+        "الإشكالية 2"
+      ],
+      "cardCount": 12,
+      "sizeBytes": 3032,
+      "updatedAt": "2027-01-01T09:43:41.326228Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_phil_p2_math_science.hfz"
+    },
+    {
+      "bookId": "bac-dz-phil-p3",
+      "title": "أقوال الفلاسفة — الإشكالية 3 (الإدراك، اللغة والفكر، الشعور واللاشعور)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الفلسفة",
+      "tags": [
+        "أقوال الفلاسفة",
+        "الإشكالية 3"
+      ],
+      "cardCount": 11,
+      "sizeBytes": 2756,
+      "updatedAt": "2027-01-01T09:43:41.326228Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_phil_p3_perception_language.hfz"
+    },
+    {
+      "bookId": "bac-dz-phil-p4",
+      "title": "أقوال الفلاسفة — الإشكالية 4 (الذاكرة، العادة والإرادة، الحرية)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الفلسفة",
+      "tags": [
+        "أقوال الفلاسفة",
+        "الإشكالية 4"
+      ],
+      "cardCount": 10,
+      "sizeBytes": 2542,
+      "updatedAt": "2027-01-01T09:43:41.326228Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_phil_p4_memory_habit_freedom.hfz"
+    },
+    {
+      "bookId": "bac-dz-phil-p5",
+      "title": "أقوال الفلاسفة — الإشكالية 5 (الأخلاق، العدالة، الأنظمة الاقتصادية)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الفلسفة",
+      "tags": [
+        "أقوال الفلاسفة",
+        "الإشكالية 5"
+      ],
+      "cardCount": 10,
+      "sizeBytes": 2698,
+      "updatedAt": "2027-01-01T09:43:41.326228Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_phil_p5_ethics_economy.hfz"
+    },
+    {
+      "bookId": "bac-dz-phil-p6",
+      "title": "منهجية كتابة المقالات الفلسفية (بكالوريا الجزائر)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الفلسفة",
+      "tags": [
+        "منهجية",
+        "مقالات فلسفية"
+      ],
+      "cardCount": 8,
+      "sizeBytes": 3002,
+      "updatedAt": "2027-01-01T09:43:41.326228Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_phil_p6_methodology.hfz"
     },
     {
       "bookId": "bac-dz-phys-u1",
@@ -408,6 +732,247 @@
       "sizeBytes": 2560,
       "updatedAt": "2027-01-01T01:21:26.878911Z",
       "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_physics_unit6_esterification.hfz"
+    },
+    {
+      "bookId": "bem-dz-bio",
+      "title": "أهم مفاهيم علوم الطبيعة والحياة — شهادة التعليم المتوسط (BEM)",
+      "author": "مكتبة حافظ",
+      "level": "شهادة التعليم المتوسط (BEM)",
+      "subject": "علوم الطبيعة والحياة",
+      "tags": [
+        "علوم",
+        "BEM"
+      ],
+      "cardCount": 8,
+      "sizeBytes": 2675,
+      "updatedAt": "2027-01-01T09:45:38.281163Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bem_dz_bio_concepts.hfz"
+    },
+    {
+      "bookId": "bem-dz-civic",
+      "title": "ملخص التربية المدنية — شهادة التعليم المتوسط (BEM)",
+      "author": "مكتبة حافظ",
+      "level": "شهادة التعليم المتوسط (BEM)",
+      "subject": "التربية المدنية",
+      "tags": [
+        "ملخص",
+        "BEM"
+      ],
+      "cardCount": 8,
+      "sizeBytes": 2514,
+      "updatedAt": "2027-01-01T09:45:38.281163Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bem_dz_civic_edu.hfz"
+    },
+    {
+      "bookId": "bem-dz-en",
+      "title": "أهم أسئلة وقواعد الإنجليزية — شهادة التعليم المتوسط (BEM)",
+      "author": "مكتبة حافظ",
+      "level": "شهادة التعليم المتوسط (BEM)",
+      "subject": "الإنجليزية",
+      "tags": [
+        "إنجليزية",
+        "BEM"
+      ],
+      "cardCount": 8,
+      "sizeBytes": 2275,
+      "updatedAt": "2027-01-01T09:45:38.281163Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bem_dz_english_guide.hfz"
+    },
+    {
+      "bookId": "bem-dz-fr",
+      "title": "أهم أسئلة وقواعد الفرنسية — شهادة التعليم المتوسط (BEM)",
+      "author": "مكتبة حافظ",
+      "level": "شهادة التعليم المتوسط (BEM)",
+      "subject": "الفرنسية",
+      "tags": [
+        "فرنسية",
+        "BEM"
+      ],
+      "cardCount": 8,
+      "sizeBytes": 2521,
+      "updatedAt": "2027-01-01T09:45:38.281163Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bem_dz_french_guide.hfz"
+    },
+    {
+      "bookId": "bem-dz-geo-terms",
+      "title": "مصطلحات الجغرافيا — شهادة التعليم المتوسط (BEM)",
+      "author": "مكتبة حافظ",
+      "level": "شهادة التعليم المتوسط (BEM)",
+      "subject": "الجغرافيا",
+      "tags": [
+        "مصطلحات",
+        "BEM"
+      ],
+      "cardCount": 12,
+      "sizeBytes": 2984,
+      "updatedAt": "2027-01-01T09:45:38.281163Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bem_dz_geography_terms.hfz"
+    },
+    {
+      "bookId": "bem-dz-hist-dates",
+      "title": "تواريخ التاريخ المهمة — شهادة التعليم المتوسط (BEM)",
+      "author": "مكتبة حافظ",
+      "level": "شهادة التعليم المتوسط (BEM)",
+      "subject": "التاريخ",
+      "tags": [
+        "تواريخ",
+        "BEM"
+      ],
+      "cardCount": 18,
+      "sizeBytes": 2686,
+      "updatedAt": "2027-01-01T09:45:38.281163Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bem_dz_history_dates.hfz"
+    },
+    {
+      "bookId": "bem-dz-hist-fig-terms",
+      "title": "شخصيات ومصطلحات التاريخ — شهادة التعليم المتوسط (BEM)",
+      "author": "مكتبة حافظ",
+      "level": "شهادة التعليم المتوسط (BEM)",
+      "subject": "التاريخ",
+      "tags": [
+        "شخصيات",
+        "مصطلحات",
+        "BEM"
+      ],
+      "cardCount": 12,
+      "sizeBytes": 2781,
+      "updatedAt": "2027-01-01T09:45:38.281163Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bem_dz_history_figures_terms.hfz"
+    },
+    {
+      "bookId": "bem-dz-islamic",
+      "title": "ملخص التربية الإسلامية — شهادة التعليم المتوسط (BEM)",
+      "author": "مكتبة حافظ",
+      "level": "شهادة التعليم المتوسط (BEM)",
+      "subject": "التربية الإسلامية",
+      "tags": [
+        "ملخص",
+        "BEM"
+      ],
+      "cardCount": 10,
+      "sizeBytes": 2898,
+      "updatedAt": "2027-01-01T09:45:38.281163Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bem_dz_islamic_edu.hfz"
+    },
+    {
+      "bookId": "bem-dz-math",
+      "title": "أهم قوانين الرياضيات — شهادة التعليم المتوسط (BEM)",
+      "author": "مكتبة حافظ",
+      "level": "شهادة التعليم المتوسط (BEM)",
+      "subject": "الرياضيات",
+      "tags": [
+        "قوانين",
+        "BEM"
+      ],
+      "cardCount": 11,
+      "sizeBytes": 2823,
+      "updatedAt": "2027-01-01T09:45:38.281163Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bem_dz_math_formulas.hfz"
+    },
+    {
+      "bookId": "bem-dz-phys",
+      "title": "أهم قوانين الفيزياء — شهادة التعليم المتوسط (BEM)",
+      "author": "مكتبة حافظ",
+      "level": "شهادة التعليم المتوسط (BEM)",
+      "subject": "الفيزياء",
+      "tags": [
+        "قوانين",
+        "BEM"
+      ],
+      "cardCount": 10,
+      "sizeBytes": 3014,
+      "updatedAt": "2027-01-01T09:45:38.281163Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bem_dz_physics_formulas.hfz"
+    },
+    {
+      "bookId": "gen-en-daily-a1-a2",
+      "title": "أهم الكلمات والجمل اليومية في الإنجليزية (A1–A2)",
+      "author": "مكتبة حافظ",
+      "level": "اللغات والثقافة العامة",
+      "subject": "الإنجليزية",
+      "tags": [
+        "إنجليزية",
+        "مبتدئ A1-A2"
+      ],
+      "cardCount": 20,
+      "sizeBytes": 2927,
+      "updatedAt": "2027-01-01T09:45:54.377702Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/general_english_daily_a1_a2.hfz"
+    },
+    {
+      "bookId": "gen-en-irregular",
+      "title": "الأفعال الشاذة الأكثر استعمالاً في الإنجليزية (Irregular Verbs)",
+      "author": "مكتبة حافظ",
+      "level": "اللغات والثقافة العامة",
+      "subject": "الإنجليزية",
+      "tags": [
+        "إنجليزية",
+        "قواعد"
+      ],
+      "cardCount": 28,
+      "sizeBytes": 2699,
+      "updatedAt": "2027-01-01T09:45:54.377702Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/general_english_irregular_verbs.hfz"
+    },
+    {
+      "bookId": "gen-fr-conjugaison",
+      "title": "قواعد تصريف الأفعال الأساسية في الفرنسية (Conjugaison)",
+      "author": "مكتبة حافظ",
+      "level": "اللغات والثقافة العامة",
+      "subject": "الفرنسية",
+      "tags": [
+        "فرنسية",
+        "قواعد"
+      ],
+      "cardCount": 10,
+      "sizeBytes": 2212,
+      "updatedAt": "2027-01-01T09:45:54.377702Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/general_french_conjugaison.hfz"
+    },
+    {
+      "bookId": "gen-fr-daily-a1-a2",
+      "title": "أهم الكلمات والجمل اليومية في الفرنسية (A1–A2)",
+      "author": "مكتبة حافظ",
+      "level": "اللغات والثقافة العامة",
+      "subject": "الفرنسية",
+      "tags": [
+        "فرنسية",
+        "مبتدئ A1-A2"
+      ],
+      "cardCount": 16,
+      "sizeBytes": 2497,
+      "updatedAt": "2027-01-01T09:45:54.377702Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/general_french_daily_a1_a2.hfz"
+    },
+    {
+      "bookId": "gen-nawawi-40",
+      "title": "الأربعون النووية (للحفظ والمراجعة)",
+      "author": "مكتبة حافظ",
+      "level": "اللغات والثقافة العامة",
+      "subject": "العلوم الشرعية",
+      "tags": [
+        "الأربعون النووية",
+        "حفظ"
+      ],
+      "cardCount": 24,
+      "sizeBytes": 4812,
+      "updatedAt": "2027-01-01T09:45:54.377702Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/general_nawawi_40_hadith.hfz"
+    },
+    {
+      "bookId": "gen-world-capitals",
+      "title": "عواصم ودول العالم (ثقافة عامة)",
+      "author": "مكتبة حافظ",
+      "level": "اللغات والثقافة العامة",
+      "subject": "ثقافة عامة",
+      "tags": [
+        "ثقافة عامة",
+        "عواصم"
+      ],
+      "cardCount": 10,
+      "sizeBytes": 2275,
+      "updatedAt": "2027-01-01T09:45:54.377702Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/general_world_capitals.hfz"
     }
   ]
 }
