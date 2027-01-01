@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2027-01-01T09:45:54.377702Z",
+  "updatedAt": "2027-01-01T09:58:34.289926Z",
   "books": [
     {
       "bookId": "bac-dz-accounting",
@@ -973,6 +973,133 @@
       "sizeBytes": 2275,
       "updatedAt": "2027-01-01T09:45:54.377702Z",
       "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/general_world_capitals.hfz"
+    },
+    {
+      "bookId": "vis-dz-traffic",
+      "title": "إشارات المرور المصوّرة (كود السياقة في الجزائر)",
+      "author": "مكتبة حافظ",
+      "level": "اللغات والثقافة العامة",
+      "subject": "قانون المرور",
+      "tags": [
+        "مصوّر",
+        "كود السياقة",
+        "إشارات المرور"
+      ],
+      "cardCount": 16,
+      "sizeBytes": 146554,
+      "updatedAt": "2027-01-01T09:58:34.289926Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/visual_algeria_traffic_signs.hfz"
+    },
+    {
+      "bookId": "vis-bac-maps-diag",
+      "title": "خرائط ومخططات البكالوريا المصوّرة (تاريخ، جغرافيا، علوم)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "التاريخ والجغرافيا",
+      "tags": [
+        "مصوّر",
+        "خرائط ومخططات"
+      ],
+      "cardCount": 6,
+      "sizeBytes": 112871,
+      "updatedAt": "2027-01-01T09:58:34.289926Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/visual_bac_maps_diagrams.hfz"
+    },
+    {
+      "bookId": "vis-bac-phys-curves",
+      "title": "منحنيات الفيزياء المصوّرة (بكالوريا الجزائر)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الفيزياء",
+      "tags": [
+        "مصوّر",
+        "منحنيات",
+        "فيزياء"
+      ],
+      "cardCount": 6,
+      "sizeBytes": 64780,
+      "updatedAt": "2027-01-01T09:58:34.289926Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/visual_bac_physics_curves.hfz"
+    },
+    {
+      "bookId": "vis-prim-ar-alpha",
+      "title": "الحروف العربية المصوّرة (أ – ي)",
+      "author": "مكتبة حافظ",
+      "level": "التعليم الابتدائي",
+      "subject": "اللغة العربية",
+      "tags": [
+        "مصوّر",
+        "حروف",
+        "ابتدائي"
+      ],
+      "cardCount": 28,
+      "sizeBytes": 255390,
+      "updatedAt": "2027-01-01T09:58:34.289926Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/visual_primary_arabic_alphabet.hfz"
+    },
+    {
+      "bookId": "vis-prim-en-alpha",
+      "title": "الحروف الإنجليزية المصوّرة (A – Z)",
+      "author": "مكتبة حافظ",
+      "level": "التعليم الابتدائي",
+      "subject": "الإنجليزية",
+      "tags": [
+        "مصوّر",
+        "حروف",
+        "ابتدائي"
+      ],
+      "cardCount": 26,
+      "sizeBytes": 236587,
+      "updatedAt": "2027-01-01T09:58:34.289926Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/visual_primary_english_alphabet.hfz"
+    },
+    {
+      "bookId": "vis-prim-mul",
+      "title": "جدول الضرب المصوّر (من 1 إلى 10)",
+      "author": "مكتبة حافظ",
+      "level": "التعليم الابتدائي",
+      "subject": "الرياضيات",
+      "tags": [
+        "مصوّر",
+        "جدول الضرب",
+        "ابتدائي"
+      ],
+      "cardCount": 10,
+      "sizeBytes": 118426,
+      "updatedAt": "2027-01-01T09:58:34.289926Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/visual_primary_multiplication.hfz"
+    },
+    {
+      "bookId": "vis-prim-scn",
+      "title": "الأشكال والألوان والأرقام المصوّرة (عربي / إنجليزي)",
+      "author": "مكتبة حافظ",
+      "level": "التعليم الابتدائي",
+      "subject": "التعلّم المبكر",
+      "tags": [
+        "مصوّر",
+        "أشكال وألوان",
+        "ابتدائي"
+      ],
+      "cardCount": 20,
+      "sizeBytes": 82213,
+      "updatedAt": "2027-01-01T09:58:34.289926Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/visual_primary_shapes_colors_numbers.hfz"
+    },
+    {
+      "bookId": "vis-world-flags",
+      "title": "أعلام دول العالم المصوّرة",
+      "author": "مكتبة حافظ",
+      "level": "اللغات والثقافة العامة",
+      "subject": "ثقافة عامة",
+      "tags": [
+        "مصوّر",
+        "أعلام",
+        "ثقافة عامة"
+      ],
+      "cardCount": 16,
+      "sizeBytes": 35471,
+      "updatedAt": "2027-01-01T09:58:34.289926Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/visual_world_flags.hfz"
     }
   ]
 }
