@@ -1,7 +1,39 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2027-01-01T01:15:41.752564Z",
+  "updatedAt": "2027-01-01T01:21:26.878911Z",
   "books": [
+    {
+      "bookId": "bac-dz-en-questions",
+      "title": "أهم أسئلة الإنجليزية في البكالوريا (معناها وطريقة الإجابة)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الإنجليزية",
+      "tags": [
+        "أسئلة البكالوريا",
+        "إنجليزية",
+        "منهجية"
+      ],
+      "cardCount": 24,
+      "sizeBytes": 6222,
+      "updatedAt": "2027-01-01T01:21:26.878911Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_english_questions_guide.hfz"
+    },
+    {
+      "bookId": "bac-dz-fr-questions",
+      "title": "أهم أسئلة الفرنسية في البكالوريا (معناها وطريقة الإجابة)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الفرنسية",
+      "tags": [
+        "أسئلة البكالوريا",
+        "فرنسية",
+        "منهجية"
+      ],
+      "cardCount": 24,
+      "sizeBytes": 6460,
+      "updatedAt": "2027-01-01T01:21:26.878911Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_french_questions_guide.hfz"
+    },
     {
       "bookId": "bac-dz-geo-terms-u1",
       "title": "مصطلحات الجغرافيا — الوحدة 1 (واقع الاقتصاد العالمي)",
@@ -200,6 +232,182 @@
       "sizeBytes": 7385,
       "updatedAt": "2026-12-31T19:56:56.834122Z",
       "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_islamic_sciences_complete.hfz"
+    },
+    {
+      "bookId": "bac-dz-math-u1",
+      "title": "قوانين الرياضيات — الوحدة 1 (الدوال، الأسية واللوغاريتمية)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الرياضيات",
+      "tags": [
+        "معادلات",
+        "الوحدة 1",
+        "الدوال"
+      ],
+      "cardCount": 20,
+      "sizeBytes": 3879,
+      "updatedAt": "2027-01-01T01:21:26.878911Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_math_unit1_functions.hfz"
+    },
+    {
+      "bookId": "bac-dz-math-u2",
+      "title": "قوانين الرياضيات — الوحدة 2 (المتتاليات العددية)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الرياضيات",
+      "tags": [
+        "معادلات",
+        "الوحدة 2",
+        "المتتاليات"
+      ],
+      "cardCount": 14,
+      "sizeBytes": 2689,
+      "updatedAt": "2027-01-01T01:21:26.878911Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_math_unit2_sequences.hfz"
+    },
+    {
+      "bookId": "bac-dz-math-u3",
+      "title": "قوانين الرياضيات — الوحدة 3 (الدوال الأصلية والتكامل)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الرياضيات",
+      "tags": [
+        "معادلات",
+        "الوحدة 3",
+        "التكامل"
+      ],
+      "cardCount": 14,
+      "sizeBytes": 2779,
+      "updatedAt": "2027-01-01T01:21:26.878911Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_math_unit3_integrals.hfz"
+    },
+    {
+      "bookId": "bac-dz-math-u4",
+      "title": "قوانين الرياضيات — الوحدة 4 (الاحتمالات والعدّ)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الرياضيات",
+      "tags": [
+        "معادلات",
+        "الوحدة 4",
+        "الاحتمالات"
+      ],
+      "cardCount": 14,
+      "sizeBytes": 2829,
+      "updatedAt": "2027-01-01T01:21:26.878911Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_math_unit4_probabilities.hfz"
+    },
+    {
+      "bookId": "bac-dz-math-u5",
+      "title": "قوانين الرياضيات — الوحدة 5 (الأعداد المركبة)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الرياضيات",
+      "tags": [
+        "معادلات",
+        "الوحدة 5",
+        "الأعداد المركبة"
+      ],
+      "cardCount": 16,
+      "sizeBytes": 3287,
+      "updatedAt": "2027-01-01T01:21:26.878911Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_math_unit5_complex.hfz"
+    },
+    {
+      "bookId": "bac-dz-phys-u1",
+      "title": "قوانين الفيزياء — الوحدة 1 (المتابعة الزمنية)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الفيزياء",
+      "tags": [
+        "قوانين",
+        "الوحدة 1",
+        "كيمياء"
+      ],
+      "cardCount": 14,
+      "sizeBytes": 3301,
+      "updatedAt": "2027-01-01T01:21:26.878911Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_physics_unit1_kinetics.hfz"
+    },
+    {
+      "bookId": "bac-dz-phys-u2",
+      "title": "قوانين الفيزياء — الوحدة 2 (التحولات النووية)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الفيزياء",
+      "tags": [
+        "قوانين",
+        "الوحدة 2",
+        "نووي"
+      ],
+      "cardCount": 14,
+      "sizeBytes": 3104,
+      "updatedAt": "2027-01-01T01:21:26.878911Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_physics_unit2_nuclear.hfz"
+    },
+    {
+      "bookId": "bac-dz-phys-u3",
+      "title": "قوانين الفيزياء — الوحدة 3 (الظواهر الكهربائية RC و RL)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الفيزياء",
+      "tags": [
+        "قوانين",
+        "الوحدة 3",
+        "كهرباء"
+      ],
+      "cardCount": 16,
+      "sizeBytes": 3039,
+      "updatedAt": "2027-01-01T01:21:26.878911Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_physics_unit3_electricity.hfz"
+    },
+    {
+      "bookId": "bac-dz-phys-u4",
+      "title": "قوانين الفيزياء — الوحدة 4 (تطور جملة كيميائية pH)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الفيزياء",
+      "tags": [
+        "قوانين",
+        "الوحدة 4",
+        "pH"
+      ],
+      "cardCount": 14,
+      "sizeBytes": 2987,
+      "updatedAt": "2027-01-01T01:21:26.878911Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_physics_unit4_equilibrium.hfz"
+    },
+    {
+      "bookId": "bac-dz-phys-u5",
+      "title": "قوانين الفيزياء — الوحدة 5 (تطور جملة ميكانيكية)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الفيزياء",
+      "tags": [
+        "قوانين",
+        "الوحدة 5",
+        "ميكانيك"
+      ],
+      "cardCount": 18,
+      "sizeBytes": 3965,
+      "updatedAt": "2027-01-01T01:21:26.878911Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_physics_unit5_mechanics.hfz"
+    },
+    {
+      "bookId": "bac-dz-phys-u6",
+      "title": "قوانين الفيزياء — الوحدة 6 (الأسترة والإماهة)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الفيزياء",
+      "tags": [
+        "قوانين",
+        "الوحدة 6",
+        "الأسترة"
+      ],
+      "cardCount": 10,
+      "sizeBytes": 2560,
+      "updatedAt": "2027-01-01T01:21:26.878911Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_physics_unit6_esterification.hfz"
     },
     {
       "bookId": "online-english-vocab-01",
