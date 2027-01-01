@@ -1,7 +1,97 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-12-31T19:56:56.834122Z",
+  "updatedAt": "2027-01-01T01:15:41.752564Z",
   "books": [
+    {
+      "bookId": "bac-dz-geo-terms-u1",
+      "title": "مصطلحات الجغرافيا — الوحدة 1 (واقع الاقتصاد العالمي)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الجغرافيا",
+      "tags": [
+        "مصطلحات",
+        "الوحدة 1"
+      ],
+      "cardCount": 20,
+      "sizeBytes": 3808,
+      "updatedAt": "2027-01-01T01:15:41.752564Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_geography_terms_unit1.hfz"
+    },
+    {
+      "bookId": "bac-dz-geo-terms-u2",
+      "title": "مصطلحات الجغرافيا — الوحدة 2 (القوى الاقتصادية الكبرى)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الجغرافيا",
+      "tags": [
+        "مصطلحات",
+        "الوحدة 2"
+      ],
+      "cardCount": 18,
+      "sizeBytes": 3687,
+      "updatedAt": "2027-01-01T01:15:41.752564Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_geography_terms_unit2.hfz"
+    },
+    {
+      "bookId": "bac-dz-geo-terms-u3",
+      "title": "مصطلحات الجغرافيا — الوحدة 3 (الاقتصاد والتنمية في الجنوب)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "الجغرافيا",
+      "tags": [
+        "مصطلحات",
+        "الوحدة 3"
+      ],
+      "cardCount": 15,
+      "sizeBytes": 3235,
+      "updatedAt": "2027-01-01T01:15:41.752564Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_geography_terms_unit3.hfz"
+    },
+    {
+      "bookId": "bac-dz-hist-dates-u1",
+      "title": "تواريخ التاريخ — الوحدة 1 (الثنائية القطبية)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "التاريخ",
+      "tags": [
+        "تواريخ",
+        "الوحدة 1"
+      ],
+      "cardCount": 26,
+      "sizeBytes": 3650,
+      "updatedAt": "2027-01-01T01:15:41.752564Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_history_dates_unit1.hfz"
+    },
+    {
+      "bookId": "bac-dz-hist-dates-u2",
+      "title": "تواريخ التاريخ — الوحدة 2 (الثورة الجزائرية)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "التاريخ",
+      "tags": [
+        "تواريخ",
+        "الوحدة 2"
+      ],
+      "cardCount": 28,
+      "sizeBytes": 3939,
+      "updatedAt": "2027-01-01T01:15:41.752564Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_history_dates_unit2.hfz"
+    },
+    {
+      "bookId": "bac-dz-hist-dates-u3",
+      "title": "تواريخ التاريخ — الوحدة 3 (حركات التحرر)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "التاريخ",
+      "tags": [
+        "تواريخ",
+        "الوحدة 3"
+      ],
+      "cardCount": 18,
+      "sizeBytes": 2886,
+      "updatedAt": "2027-01-01T01:15:41.752564Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_history_dates_unit3.hfz"
+    },
     {
       "bookId": "bac-dz-hist-figures-u1",
       "title": "شخصيات التاريخ — الوحدة 1 (الثنائية القطبية)",
@@ -49,6 +139,51 @@
       "sizeBytes": 3330,
       "updatedAt": "2026-12-31T19:34:32.524156Z",
       "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_history_figures_unit3.hfz"
+    },
+    {
+      "bookId": "bac-dz-hist-terms-u1",
+      "title": "مصطلحات التاريخ — الوحدة 1 (الثنائية القطبية)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "التاريخ",
+      "tags": [
+        "مصطلحات",
+        "الوحدة 1"
+      ],
+      "cardCount": 20,
+      "sizeBytes": 3929,
+      "updatedAt": "2027-01-01T01:15:41.752564Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_history_terms_unit1.hfz"
+    },
+    {
+      "bookId": "bac-dz-hist-terms-u2",
+      "title": "مصطلحات التاريخ — الوحدة 2 (الثورة الجزائرية)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "التاريخ",
+      "tags": [
+        "مصطلحات",
+        "الوحدة 2"
+      ],
+      "cardCount": 20,
+      "sizeBytes": 4034,
+      "updatedAt": "2027-01-01T01:15:41.752564Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_history_terms_unit2.hfz"
+    },
+    {
+      "bookId": "bac-dz-hist-terms-u3",
+      "title": "مصطلحات التاريخ — الوحدة 3 (حركات التحرر)",
+      "author": "مكتبة حافظ",
+      "level": "بكالوريا الجزائر",
+      "subject": "التاريخ",
+      "tags": [
+        "مصطلحات",
+        "الوحدة 3"
+      ],
+      "cardCount": 15,
+      "sizeBytes": 3140,
+      "updatedAt": "2027-01-01T01:15:41.752564Z",
+      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_history_terms_unit3.hfz"
     },
     {
       "bookId": "bac-dz-sharia-complete",
