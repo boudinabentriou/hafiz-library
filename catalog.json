@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2027-01-01T01:21:26.878911Z",
+  "updatedAt": "2027-01-01T09:37:11.328100Z",
   "books": [
     {
       "bookId": "bac-dz-en-questions",
@@ -408,52 +408,6 @@
       "sizeBytes": 2560,
       "updatedAt": "2027-01-01T01:21:26.878911Z",
       "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/bac_dz_physics_unit6_esterification.hfz"
-    },
-    {
-      "bookId": "online-english-vocab-01",
-      "title": "Essential English Vocabulary",
-      "author": "Hafiz Library",
-      "level": "Languages",
-      "subject": "English",
-      "tags": [
-        "english",
-        "vocabulary"
-      ],
-      "cardCount": 5,
-      "sizeBytes": 1072,
-      "updatedAt": "2026-12-29T10:00:00Z",
-      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/english_vocab_starter.hfz"
-    },
-    {
-      "bookId": "online-history-dates-01",
-      "title": "تواريخ تاريخية مهمة",
-      "author": "مكتبة حافظ",
-      "level": "الثانوي",
-      "subject": "التاريخ",
-      "tags": [
-        "تاريخ",
-        "تواريخ"
-      ],
-      "cardCount": 4,
-      "sizeBytes": 1023,
-      "updatedAt": "2026-12-29T10:00:00Z",
-      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/history_dates_sample.hfz"
-    },
-    {
-      "bookId": "book-physics-unit2-demo",
-      "title": "ملخص الفيزياء — الوحدة 2 (الميكانيكا)",
-      "author": "طارق",
-      "level": "الأول ثانوي",
-      "subject": "الفيزياء",
-      "tags": [
-        "فيزياء",
-        "ميكانيكا",
-        "نيوتن"
-      ],
-      "cardCount": 5,
-      "sizeBytes": 4947,
-      "updatedAt": "2026-12-27T12:00:00Z",
-      "downloadUrl": "https://boudinabentriou.github.io/hafiz-library/books/physics_unit2_sample.hfz"
     }
   ]
 }
